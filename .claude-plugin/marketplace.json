@@ -1,0 +1,12 @@
+{
+  "name": "small-business-claude-kit",
+  "description": "Plain-language Claude Code skills for small business owners.",
+  "owner": { "name": "Small Business Claude Kit contributors" },
+  "plugins": [
+    {
+      "name": "small-business-kit",
+      "source": "./",
+      "description": "Check files before publishing, review a website, write product listings, and draft customer replies."
+    }
+  ]
+}

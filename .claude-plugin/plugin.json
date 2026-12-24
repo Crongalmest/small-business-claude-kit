@@ -1,0 +1,8 @@
+{
+  "name": "small-business-kit",
+  "version": "0.1.0",
+  "description": "Claude Code skills for small business owners: check files before publishing, review a website, write product listings, and draft customer replies.",
+  "author": { "name": "Small Business Claude Kit contributors" },
+  "license": "MIT",
+  "keywords": ["small-business", "beginner", "website", "ecommerce", "secrets"]
+}
