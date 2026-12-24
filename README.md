@@ -27,6 +27,8 @@ In Claude Code, run these one at a time:
 /plugin install small-business-kit@small-business-claude-kit
 ```
 
+The first command needs [Git](https://git-scm.com/downloads). Without Git, choose **Code > Download ZIP** on this page, unzip it, and use the folder's location in the first command instead, such as `/plugin marketplace add C:\Users\you\Downloads\small-business-claude-kit-main`. Pick the folder that contains this README.
+
 Then ask in your own words, such as "Is this folder safe to put on GitHub?", or type `/small-business-kit:safe-to-publish`.
 
 ## Use the checker on its own
